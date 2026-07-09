@@ -1,4 +1,4 @@
-# ⭐ HackerRank SQL Solutions
+#  HackerRank SQL Solutions
 
 ## Overview
 
@@ -6,7 +6,7 @@ This repository contains my solutions to HackerRank SQL challenges covering fund
 
 ## Achievement
 
-🏆 Earned the **5-Star SQL Badge** on HackerRank by successfully completing all SQL challenge levels.
+ Earned the **5-Star SQL Badge** on HackerRank by successfully completing all SQL challenge levels.
 
 ## Topics Covered
 
@@ -97,6 +97,7 @@ Successfully completed all SQL challenge levels and achieved the **5-Star SQL Ba
 ---
 
 ### Author
+Tanushree Vijaykar
 
 **Tanushree Vijaykar**
 
